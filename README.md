@@ -18,7 +18,7 @@ source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 ## Run Project
-1. Put your policy document in data/ (e.g. data/For Task - Policy file.pdf)
+1. Put your policy document in `data/` (e.g. `data/For Task - Policy file.pdf`)
 2. Run the ingestion step:
 ```bash
 python ingest.py
